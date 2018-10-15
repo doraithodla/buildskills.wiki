@@ -36,7 +36,8 @@ Ideally:
 1. Each workshop should be about 3 days since most of it will be hands-on
 1. At least one week gap should be given between any two workshops since they need to do build a few micro-projects in each
 
-* [[Resources]] Free books and blogs
+* [[Resources]]
 * [[Open Source Projects in AI]] - On Github
 * [[Tools and APIs]] - on Github
+
 
