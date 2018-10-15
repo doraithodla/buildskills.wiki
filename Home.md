@@ -13,6 +13,7 @@ We will learn through practice. Every topic (except concepts) will have the same
 1. Walk through the code of an application 
 1. Build a couple of micro-projects based on the code
 
+We plan to build AI skills through a series of courses. Each one helps us build one core skill that is required to learn the next. 
 
 1. [[Course Python Programming]]
 1. [[Course PyData]]
