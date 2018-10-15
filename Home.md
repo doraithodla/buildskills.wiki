@@ -1,4 +1,18 @@
-There will be three workshops in Machine Learning with Python. These are
+"Artificial intelligence is becoming increasingly relevant in the modern world where everything is driven by data and automation. It is used extensively across many fields such as image recognition, robotics, search engines, and self-driving cars."
+
+In this series of workshops, we will learn the skills to build AI applications. We will start with a few basic concepts and slowly start getting deeper into each skill we need to learn. To build an application using AI technologies, we need to learn:
+
+1. Programming Skills (hence the Python course)
+1. Data Skills (learning to work with data, cleaning and transforming it)
+1. Learning to use the data and derive value from it (Machine Learning) and Deep Learning
+
+We will learn through practice. Every topic (except concepts) will have the same learning path. 
+
+1. Learn the core ideas
+1. Learn the tools and techniques (for example a simple prediction application using supervised learning)
+1. Walk through the code of an application 
+1. Build a couple of micro-projects based on the code
+
 
 1. [[Course Python Programming]]
 1. [[Course PyData]]
