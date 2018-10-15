@@ -24,8 +24,8 @@ Core courses for building ML/AI applications
 
 A few interesting but optional courses you can take 
 
-1. [[Course AI for Education]]
-1. [[Course AI for Marketing]]
+1. [[Course AI for Skill Development]]
+1. [[Course: AI for Marketing]]
 1. [[AI for Building Games]]
 
 The first course does not have any pre-requisites. PyData course has 1 and PyML course has both Python and PyData courses as pre-requisite. 
