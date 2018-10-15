@@ -1,2 +1,2 @@
-Learn Python through examples 
+[Course Python Programming]
 
