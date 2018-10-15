@@ -1,3 +1,10 @@
+Introduction to Deep Learning
+
+1. What is Deep Learning and how is it related to ML and AI
+1. What are some of the major concepts in DL?
+1. What are some of the typical applications of DL?
+1. A brief overview of tools and Libraries
+
 Artificial Neural Networks
 1. Introduction to artificial neural networks
 1. Building a neural network
