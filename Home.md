@@ -9,7 +9,8 @@ Learn Python through examples
 1. sum_of_range - the sum of a given range of numbers - for loop
 1. random_integers - generates a set of random integers - teaching random module and randint function
 1. stats1 - given a set of random numbers calculate minimum, maximum, sum, average (also teaches lists)
-1. -- The next set of 10 programs will all be about string manipulation
+
+The next set of 10 programs will all be about string manipulation
 1. find - find a substring in a string
 1. find2 - find a substring using a different function - index
 1. lookup - a list to look up numbers and convert them to strings
