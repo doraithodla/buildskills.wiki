@@ -1,6 +1,13 @@
-Dealing with Data
+This course teaches you how to gather data, transform it and use it for building ML/AI applications. It will help you build skills in databases, data handling, data transformation, and data visualization.
 
-Database operations
+Data Collectors
+1. From the Web (crawlers and spiders)
+1. From RSS Feeds
+1. From Twitter
+1. From Relational Databases
+1. From Search Engines
+
+Databases
 1. create a database table
 1. alter a database table
 1. insert records
@@ -48,3 +55,8 @@ Merging files of different types
 1. Merging files of different formats
 1. Merging files based on rules
 1. Filter files based on regular expression matching
+
+Data Visualization
+1.Matplotlib - Python
+1. C3JS
+1. D3JS
