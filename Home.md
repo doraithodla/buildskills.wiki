@@ -15,10 +15,18 @@ We will learn through practice. Every topic (except concepts) will have the same
 
 We plan to build AI skills through a series of courses. Each one helps us build one core skill that is required to learn the next. 
 
+Core courses for building ML/AI applications
+
 1. [[Course Python Programming]]
 1. [[Course PyData]]
 1. [[Course PyML Python Machine Learning]]
 1. [[Course PyDL - Python Deep Learning]]
+
+A few interesting but optional courses you can take 
+
+1. [[Course AI for Education]]
+1. [[Course AI for Marketing]]
+1. [[AI for Building Games]]
 
 The first course does not have any pre-requisites. PyData course has 1 and PyML course has both Python and PyData courses as pre-requisite. 
 
