@@ -1,4 +1,4 @@
-Introduction to Machine Learning, Deep Learning, Neural Networks
+Introduction to Machine Learning
 1.  Classification and Regression Using Supervised Learning
 1. Supervised versus unsupervised learning
 
