@@ -34,26 +34,6 @@ The next set of examples dig deeper into strings and related data types.
 1. file operations - opening, reading, writing, closing
 1. file operation - dealing with multiple files
 
-The next set of operations related to database operations
-1. create a database table
-1. alter a database table
-1. insert records
-1. delete records
-1. update records
-1. select records based on various criteria
-1. select with aggregates
-1. read a csv file row by row
-1. read a csv file and parse it
-1. write a csv file
-1. load a csv file into a db
-1. read from a db and generate a csv file
-1. load json file and parse it
-1. generate a json file
-1. parse an html file
-1. generate an html file
-1. parse an xml file
-1. generate an xml file
-
 The next set of programs are about organizing code using objects
 1. create a class with methods
 1. inherit from an existing class
