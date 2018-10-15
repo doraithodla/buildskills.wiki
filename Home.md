@@ -1,13 +1,12 @@
 Learn Python through examples 
 
 #learnpy - learn Python through examples
-1. hello world - first progra
+1. hello world - first program
 1. hello you - a greeting based on your name - input
-1. convert_temp - convert centigrade to fahrenheit and reverse
-1. convert_units - a generic version of temperature converter for any units
-1. teaches integers, floating points, function definition and invocation
-1. sum_of_n - sum of n numbers. Teaches while loop
-1. sum_of_range - sum of a given range of numbers - for loop
+1. convert_temp - convert centigrade to Fahrenheit and reverse
+1. convert_units - a generic version of temperature converter for any units. Teaches integers, floating points, function definition, and invocation
+1. sum_of_n - the sum of n numbers. Teaches while loop
+1. sum_of_range - the sum of a given range of numbers - for loop
 1. random_integers - generates a set of random integers - teaching random module and randint function
 1. stats1 - given a set of random numbers calculate minimum, maximum, sum, average (also teaches lists)
 1. -- The next set of 10 programs will all be about string manipulation
@@ -21,9 +20,9 @@ Learn Python through examples
 1. wordfrequecy - calculating the frequency of words given some text
 1. histogram - using wordfrequency function print a histogram of words
 1. duplicates - removing duplicate words in a string
-1. 
-1. 2018-10-01 15:50 The next set of examples dig deeper into strings and related data types.
-1. Lists - All list opeartions on strings
+
+The next set of examples dig deeper into strings and related data types.
+1. Lists - All list operations on strings
 1. List of Lists - Nested lists
 1. sets - various set operations on lists
 1. Dictionaries - Various uses of dictionaries
@@ -33,7 +32,8 @@ Learn Python through examples
 1. regex - a few explorations for the most common patterns
 1. file operations - opening, reading, writing, closing
 1. file operation - dealing with multiple files
-1. The next set of operations relate to database operations
+
+The next set of operations related to database operations
 1. create a database table
 1. alter a database table
 1. insert records
@@ -48,13 +48,14 @@ Learn Python through examples
 1. read from a db and generate a csv file
 1. load json file and parse it
 1. generate a json file
-1. parse a html file
+1. parse an html file
 1. generate an html file
 1. parse an xml file
 1. generate an xml file
-1. The next set of programs are about organizing code using objects
+
+The next set of programs are about organizing code using objects
 1. create a class with methods
 1. inherit from an existing class
 1. create objects
-1. reorgnize some of the earlier programs into oo programs
+1. reorganize some of the earlier programs into oo programs
 
