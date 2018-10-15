@@ -1,6 +1,13 @@
 Introduction to Machine Learning
-1.  Classification and Regression Using Supervised Learning
-1. Supervised versus unsupervised learning
+
+1. What is Machine Learning?
+1. What are some of the major concepts in Machine Learning?
+1. How is ML related to Deep Learning, Data Science, Big Data, AI, Machine Intelligence?
+1. What are some of the major applications of Machine Learning?
+1. Supervised Learning
+1. Unsupervised Learning
+1. Semi-supervised Learning
+1. Reinforcement Learning
 
 Classification
 1. Introduction 
