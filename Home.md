@@ -1,2 +1,4 @@
-[Course Python Programming]
+[[Course Python Programming]]
+[[Course PyData]]
+[[Course PyML]]
 
