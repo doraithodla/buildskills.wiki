@@ -11,9 +11,9 @@ KNIME news, usage, and development | KNIME http://bit.ly/2CikeQr
 == Data Sources
 
 * [US Government data](https://www.data.gov/)
-/r/datasets -- a subreddit that has hundreds of interesting datasets.
-Awesome datasets -- a list of datasets, hosted on Github.
-17 places to find datasets -- a blog post with 17 data sources, and example datasets from each.
+* [Reddit Datasets](https://www.reddit.com/r/datasets)
+* [Awesome Datasets from Github](https://github.com/awesomedata/awesome-public-datasets)
+* [Places to find datasets] (https://www.dataquest.io/blog/free-datasets-for-projects/)
 
 == Other
 
