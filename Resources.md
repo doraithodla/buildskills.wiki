@@ -13,7 +13,7 @@ KNIME news, usage, and development | KNIME http://bit.ly/2CikeQr
 * [US Government data](https://www.data.gov/)
 * [Reddit Datasets](https://www.reddit.com/r/datasets)
 * [Awesome Datasets from Github](https://github.com/awesomedata/awesome-public-datasets)
-* [Places to find datasets] (https://www.dataquest.io/blog/free-datasets-for-projects/)
+* [Places to find datasets](https://www.dataquest.io/blog/free-datasets-for-projects/)
 
 == Other
 
