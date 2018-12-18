@@ -1,6 +1,7 @@
 Learn Programming through Examples
 
 #learnpy - learn Python through examples
+## Variables and Numeric Data Types
 1. hello world - first program
 1. hello you - a greeting based on your name - input
 1. convert_temp - convert centigrade to Fahrenheit and reverse
@@ -10,33 +11,30 @@ Learn Programming through Examples
 1. random_integers - generates a set of random integers - teaching random module and randint function
 1. stats1 - given a set of random numbers calculate minimum, maximum, sum, average (also teaches lists)
 
-The next set of 10 programs will all be about string manipulation
+##Strings and Lists
 1. find - find a substring in a string
 1. find2 - find a substring using a different function - index
-1. lookup - a list to look up numbers and convert them to strings
-1. lookup - introduction to dictionaries (a faster way to lookup)
-1. checkprint - a check printing program using lookup
-1. words2nums - convert a string describing an amount to its numerical equivalent
 1. string2words - splitting a string into words
-1. wordfrequecy - calculating the frequency of words given some text
-1. histogram - using wordfrequency function print a histogram of words
+1. Lists - create a list of noise words
+1. lookup - a list to look up numbers and convert them to strings for example ["zero",'one','two','three','four',..."nine"]
+1. words2nums - convert a string describing a two digit amount to its numerical equivalent (can be done using two lists)
 1. duplicates - removing duplicate words in a string
+1. wordset - convert a list to set (create two sets one from a string to list to set and another set of noise words)
+1. cleanwords - eliminate noisewords from the wordset
 
-The next set of examples dig deeper into strings and related data types.
-1. Lists - All list operations on strings
-1. List of Lists - Nested lists
-1. sets - various set operations on lists
+Dictionaries and Files
+
 1. Dictionaries - Various uses of dictionaries
 1. converting lists to dictionaries and vice versa
-1. linked lists - simulating linked lists using lists
-1. parsing strings - removing punctuations using regex
-1. regex - a few explorations for the most common patterns
-1. file operations - opening, reading, writing, closing
-1. file operation - dealing with multiple files
+1. lookup - introduction to dictionaries (a faster way to lookup)
+1. wordfrequecy - calculating the frequency of words given some text
+1. histogram - using wordfrequency function print a histogram of words
+1. linecount - open a file, read line by line and count them and print the count
+1. wordcount - open a file read the entire text, split it and count the words and print it
+1. wordfreq2 - rewrite the wordfreq program to take the text from a file and count the words
 
-The next set of programs are about organizing code using objects
-1. create a class with methods
-1. inherit from an existing class
-1. create objects
+#Classes and Objects
+1. An animal class 
+1. inherit from animal and print various sounds of animals
 1. reorganize some of the earlier programs into oo programs
 
